@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group
+        android:id="@+id/group_departamentos"
+        android:checkableBehavior="none"
+        android:title="@string/dep">
+
+        <item
+            android:id="@+id/nav_phone"
+            android:icon="@drawable/icphone"
+            android:title="Celular e Smartphones" />
+
+        <item
+            android:id="@+id/nav_tv"
+            android:icon="@drawable/ictv"
+            android:title="TV e Vídeo" />
+
+        <item
+            android:id="@+id/nav_eletrodom"
+            android:icon="@drawable/iceletrodom"
+            android:title="Eletrodomésticos"/>
+
+        <item
+            android:id="@+id/nav_furniture"
+            android:icon="@drawable/icfurniture"
+            android:title="Móveis" />
+
+        <item
+            android:id="@+id/nav_info"
+            android:icon="@drawable/icinfo"
+            android:title="Informática" />
+
+        <item
+            android:id="@+id/nav_fashion"
+            android:icon="@drawable/icfashion"
+            android:title="Moda" />
+
+    </group>
+
+</menu>
